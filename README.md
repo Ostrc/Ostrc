@@ -5,4 +5,3 @@ I'm Leon.
 -🌱 I’m currently learning java,html,SQL
 -🍽️ I love food
 -🧮 a mathematician
-
