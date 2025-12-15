@@ -1,7 +1,7 @@
 ## Hi there 👋 
 I'm Leon.
   I'm a student  attending computer science. 
-  My favourite subject is math.
+  My favorite subject is math.
   
   -🏐 I love volleyball
   
